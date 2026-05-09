@@ -20,6 +20,7 @@ setup(
     install_requires=[
         "departure",
         "PySDL2",
+        "websockets>=11",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
