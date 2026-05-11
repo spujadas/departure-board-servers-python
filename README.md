@@ -1,8 +1,8 @@
-# Departure board servers (Python) — legacy
+# Departure board servers (Python)
 
-> **Note:** The primary board server is now the [Go board server](https://github.com/spujadas/departure-board-server-go), which drives the LED matrix on Raspberry Pi and provides a virtual display for development. The Python servers below are retained for reference and for environments where the Go server is not available.
+> **Note:** The primary board server is the [Go board server](https://github.com/spujadas/departure-board-server-go), which drives the LED matrix on Raspberry Pi and provides a virtual "ASCII" display for development. The Python servers are used as virtual graphic board servers.
 
-This package contains legacy Python board server back ends for the [departure](https://pypi.org/project/departure/) library:
+This package contains Python board server back ends for the [departure](https://pypi.org/project/departure/) library:
 
 - **Pygame** — virtual display, any platform,
 - **SDL2** — virtual display, any platform,
