@@ -6,7 +6,7 @@ This package contains Python board server back ends for the [departure](https://
 
 - **Pygame** — virtual display, any platform,
 - **SDL2** — virtual display, any platform,
-- **LED matrix** — physical board via Raspberry Pi and the Python bindings of the [rpi-rgb-led-matrix](https://github.com/hzeller/rpi-rgb-led-matrix) project.
+- **LED matrix** — physical board via Raspberry Pi and the Python bindings of the [rpi-rgb-led-matrix](https://github.com/hzeller/rpi-rgb-led-matrix) project. **Replaced by the [Go board server](https://github.com/spujadas/departure-board-server-go)**; the package published on PyPI (1.0.0) is no longer updated, and doesn't work with the current version of departure.
 
 All three back ends receive pixel content and animation instructions from the departure library over WebSocket (MessagePack wire format).
 
