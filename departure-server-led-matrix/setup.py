@@ -20,7 +20,7 @@ setup(
     install_requires=[
         "departure",
         "rgbmatrix",
-        "websockets>=11",
+        "websockets>=11.0.3",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
