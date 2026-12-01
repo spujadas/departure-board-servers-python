@@ -8,7 +8,7 @@ This package contains Python board server back ends for the [departure](https://
 - **SDL2** — virtual display, any platform,
 - **LED matrix** — **replaced by the [Go board server](https://github.com/spujadas/departure-board-server-go)**; the package has been yanked from PyPI, and doesn't work with the current version of departure. Its source is kept for reference.
 
-The back ends receive pixel content and animation instructions from the departure library over WebSocket (MessagePack wire format).
+The back ends receive pixel content and animation instructions from the departure library over WebSocket (MessagePack wire format, see the [protocol](https://github.com/spujadas/departure-board-server-go/blob/master/PROTOCOL.md)).
 
 
 
