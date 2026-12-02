@@ -12,7 +12,7 @@ long_description = README.read_text(encoding="utf-8") if README.exists() else ""
 
 setup(
     name="departure-server-sdl",
-    version="2.0.0",
+    version="2.0.1",
     author="Sébastien Pujadas",
     author_email="sebastien@pujadas.net",
     description="SDL2 Departure board back end",
