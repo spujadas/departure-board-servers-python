@@ -29,7 +29,7 @@ Then install the package:
 pip install departure-server-pygame
 ```
 
-**SDL2 back end** — see [PySDL2 prerequisites](https://pysdl2.readthedocs.io/en/latest/install.html#prerequisites). Before starting the server, ensure that `PYSDL2_DLL_PATH` points to the directory containing the SDL2 library (`SDL2.dll` on Windows). Then install:
+**SDL2 back end** — see [PySDL2 prerequisites](https://pysdl2.readthedocs.io/en/latest/install.html#prerequisites). Before starting the server, ensure that `PYSDL2_DLL_PATH` points to the directory containing the SDL2 library (`SDL2.dll` on Windows). With `departure` 2.2.0 or later, it can also be set as `server.sdl2_dll_path` in its configuration file, or with `departure-server --server-sdl2-dll-path <dir> sdl`. Then install:
 
 ```
 pip install departure-server-sdl
@@ -47,7 +47,7 @@ Use the `departure-server` command to start a board server with a specific back 
 departure-server
 ```
 
-Once started, set `DEPARTURE_BOARD_SERVER` to the board server's hostname or IP address on the client side, then start the departure client.
+Once started, set `DEPARTURE_BOARD_SERVER` (or, with `departure` 2.2.0 or later, `board.server` in its configuration file, or the `--board-server` option) to the board server's hostname or IP address on the client side, then start the departure client.
 
 
 

@@ -32,7 +32,7 @@ departure-server sdl-ext [--port 50051] [--small]
 departure-server led [--port 50051]
 ```
 
-SDL2 on Windows requires `PYSDL2_DLL_PATH` set to the directory containing `SDL2.dll`.
+SDL2 on Windows requires `PYSDL2_DLL_PATH` set to the directory containing `SDL2.dll` (with `departure` 2.2.0 or later, also `server.sdl2_dll_path` in its configuration file, or `departure-server --server-sdl2-dll-path`, applied before the back ends are imported).
 
 There are no tests or linting config in this repo. Core library testing lives in `departure-python/`.
 
